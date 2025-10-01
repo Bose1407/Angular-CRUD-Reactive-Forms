@@ -1,0 +1,19 @@
+<form (ngSubmit)="onSubmit()" [formGroup]="form" class="max-w-md mx-auto bg-white p-6 rounded-lg shadow-md space-y-4 border border-gray-200">
+
+    <div>
+        <label for="name">Name:</label>
+        <input id="name" type="text" formControlName="name" class="border p-2 rounded w-full" placeholder="Enter your name">
+    </div>
+    
+    <div>
+        <label for="email">Email:</label>
+        <input id="email" type="email" formControlName="email" class="border p-2 rounded w-full" placeholder="Enter your email">
+    </div>
+    
+    <div>
+        <label for="password">Password:</label>
+        <input id="password" type="password" formControlName="password" class="border p-2 rounded w-full" placeholder="Enter your password">
+    </div>
+    
+    <button type="submit" class="bg-blue-500 text-white p-2 rounded hover:bg-blue-600 w-full mt-4">Submit</button>
+</form>
